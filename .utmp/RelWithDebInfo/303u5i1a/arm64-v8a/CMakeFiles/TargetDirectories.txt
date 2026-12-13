@@ -1,0 +1,5 @@
+D:/Escuela/ESCOM/7_Semestre/graphics_2/AR/.utmp/RelWithDebInfo/303u5i1a/arm64-v8a/CMakeFiles/edit_cache.dir
+D:/Escuela/ESCOM/7_Semestre/graphics_2/AR/.utmp/RelWithDebInfo/303u5i1a/arm64-v8a/CMakeFiles/rebuild_cache.dir
+D:/Escuela/ESCOM/7_Semestre/graphics_2/AR/.utmp/RelWithDebInfo/303u5i1a/arm64-v8a/GameActivity/CMakeFiles/game.dir
+D:/Escuela/ESCOM/7_Semestre/graphics_2/AR/.utmp/RelWithDebInfo/303u5i1a/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
+D:/Escuela/ESCOM/7_Semestre/graphics_2/AR/.utmp/RelWithDebInfo/303u5i1a/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir

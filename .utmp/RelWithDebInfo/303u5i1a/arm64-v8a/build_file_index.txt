@@ -1,0 +1,2 @@
+D:\Escuela\ESCOM\7_Semestre\graphics_2\AR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\CMakeLists.txt
+D:\Escuela\ESCOM\7_Semestre\graphics_2\AR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\CMakeLists.txt

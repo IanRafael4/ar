@@ -1,0 +1,65 @@
+
+# ==============================
+# UNITY - AR VUFORIA PROJECT
+# ==============================
+
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# Build outputs
+[Bb]uild/
+[Bb]uilds/
+[Aa]pk/
+[Aa]ab/
+*.apk
+*.aab
+
+# IDE / Visual Studio / Rider
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svclog
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Unity generated files
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+sysinfo.txt
+
+# Crash reports
+crashlytics-build.properties
+
+# OS generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Android / Gradle
+.gradle/
+**/gradle-cache/
+local.properties
+captures/
+
+# ==============================
+# KEEP IMPORTANT PROJECT FILES
+# ==============================
+!Assets/
+!Packages/
+!ProjectSettings/
